@@ -1,0 +1,60 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(57, 10, 99, 0.77);
+}
+
+/* Fondo para la página principal (index) */
+body.index-page {
+    background: linear-gradient(135deg, #1a0533 0%, #4a0080 50%, #1a0533 100%);
+}
+
+.contenedor {
+    width: 180px;
+    /* 1.-top, bottom 2.-right, left */
+    margin: 70px auto;
+/*padding del borde hacia dentro*/
+/* como es un solo valor se aplica en el top */
+    padding: 20px;
+    background-color: rgb(82, 3, 210);
+}
+
+/* Colores para resultado PAR */
+.resultado.par {
+    background-color: #7700ff;
+    border: 3px solid #8c00ff;
+}
+
+.resultado.par p {
+    color: #001aff;
+    font-weight: bold;
+}
+
+/* Colores para resultado IMPAR */
+.resultado.impar {
+    background-color: #8400ff;
+    border: 3px solid #7a00cc;
+}
+
+.resultado.impar p {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+/* Colores para resultado ERROR */
+.resultado.error {
+    background-color: #ffff00;
+    border: 3px solid #ffaa00;
+}
+
+.resultado.error p {
+    color: #000;
+}
+
+/* Estilos para Adivina el Número */
+.label {
+    display: block;
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
